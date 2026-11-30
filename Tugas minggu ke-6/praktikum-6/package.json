@@ -1,0 +1,17 @@
+{
+  "name": "praktikum-6-express-api",
+  "version": "1.0.0",
+  "description": "RESTful API sederhana dengan Express (data in-memory)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
