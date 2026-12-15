@@ -1,0 +1,12 @@
+{
+  "name": "bmi-tracker-mern",
+  "private": true,
+  "version": "2.0.0",
+  "description": "BMI Tracker full-stack menggunakan React, Express, dan MongoDB",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "check:backend": "npm run check --prefix backend"
+  }
+}
